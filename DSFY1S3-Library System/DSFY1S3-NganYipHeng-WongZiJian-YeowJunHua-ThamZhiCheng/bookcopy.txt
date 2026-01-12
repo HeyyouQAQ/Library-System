@@ -1,0 +1,16 @@
+The Great Gatsby-copy1,true,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,15.99
+The Great Gatsby-copy2,true,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,15.99
+The Great Gatsby-copy3,true,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,15.99
+The Great Gatsby-copy4,true,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,15.99
+The Great Gatsby-copy5,true,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,15.99
+The Book Of Lost Names-copy1,true,The Book Of Lost Names,Kristin Harmel,history,1980,20.0
+The Book Of Lost Names-copy2,true,The Book Of Lost Names,Kristin Harmel,history,1980,20.0
+To Kill a Mockingcird-copy1,true,To Kill a Mockingcird,Harper Lee,Fiction,1960,15.0
+To Kill a Mockingcird-copy2,true,To Kill a Mockingcird,Harper Lee,Fiction,1960,15.0
+1984-copy1,true,1984,George Orwell,Dystopian,1949,10.0
+Harry Potter-copy1,true,Harry Potter,J.K. Rowling,Fantasy,1997,15.0
+Harry Potter-copy2,true,Harry Potter,J.K. Rowling,Fantasy,1997,15.0
+Pride and Prejudice-copy1,true,Pride and Prejudice,Romance,1813,8,8.0
+The Elements of Style-copy1,true,The Elements of Style,William Strunk Jr & E.B. White,Writing/Grammar,1918,8.0
+The Elements of Style-copy2,true,The Elements of Style,William Strunk Jr & E.B. White,Writing/Grammar,1918,8.0
+The Art of Learning-copy1,true,The Art of Learning,Josh Waitzkin,Learning,2007,12.0

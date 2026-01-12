@@ -1,0 +1,4 @@
+staff01,tralala,14,160.0
+staff02,wong,12,144.0
+staff03,Miya,15,180.0
+staff04,Miru,18,216.0

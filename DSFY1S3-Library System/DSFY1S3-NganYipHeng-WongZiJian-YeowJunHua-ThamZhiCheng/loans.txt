@@ -1,0 +1,4 @@
+L0001,member02,Harry Potter-copy1,2025-05-06,2025-05-20,2025-05-06,returned
+L0002,member01,1984-copy1,2025-05-06,2025-05-20,2025-05-27,returned
+L0003,member01,1984-copy1,2025-05-06,2025-05-20,2025-05-06,returned
+L0008,member01,The Great Gatsby-copy1,2025-05-06,2025-05-20,null,active

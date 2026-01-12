@@ -1,0 +1,5 @@
+The Great Gatsby,F. Scott Fitzgerald,Fiction,1925,15.99,5
+The Book Of Lost Names,Kristin Harmel,history,1980,20.0,2
+To Kill a Mockingcird,Harper Lee,Fiction,1960,15.0,2
+1984,George Orwell,Dystopian,1949,10.0,1
+Harry Potter,J.K. Rowling,Fantasy,1997,15.0,2

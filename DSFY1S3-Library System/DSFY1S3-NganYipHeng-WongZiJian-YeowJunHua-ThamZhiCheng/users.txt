@@ -1,0 +1,10 @@
+member01,6878,member3
+staff01,6878,staff
+member02,6878,member
+staff02,1234,staff
+staff03,9876,staff
+staff03,1234,staff
+member03,1234,member
+-3=`3,,staff
+14,niama,member
+member02,1234,member
